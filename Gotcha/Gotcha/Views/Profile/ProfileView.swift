@@ -387,7 +387,7 @@ struct ProfileView: View {
                 // Privacy Policy
                 Button {
                     HapticService.lightImpact()
-                    if let url = URL(string: "https://www.gotcha.kz/privacy.html") {
+                    if let url = URL(string: "https://www.gotcha.kz/privacy") {
                         openURL(url)
                     }
                 } label: {
