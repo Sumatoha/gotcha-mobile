@@ -29,9 +29,22 @@
 		637A67A92F2BFD1E002CB2BB /* GotchaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GotchaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		637A6EC32F3127A7002CB2BB /* Exceptions for "Gotcha" folder in "Gotcha" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 637A678D2F2BFD1C002CB2BB /* Gotcha */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		637A67902F2BFD1C002CB2BB /* Gotcha */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				637A6EC32F3127A7002CB2BB /* Exceptions for "Gotcha" folder in "Gotcha" target */,
+			);
 			path = Gotcha;
 			sourceTree = "<group>";
 		};
@@ -396,6 +409,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Gotcha/Info.plist;
 				INFOPLIST_KEY_CFBundleURLTypes = "(({CFBundleURLName = \"Gotcha.gotcha\"; CFBundleURLSchemes = (gotcha); }))";
 				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Gotcha использует календарь для синхронизации ваших событий";
 				INFOPLIST_KEY_NSCalendarsUsageDescription = "Gotcha использует календарь для синхронизации ваших событий";
@@ -440,6 +454,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Gotcha/Info.plist;
 				INFOPLIST_KEY_CFBundleURLTypes = "(({CFBundleURLName = \"Gotcha.gotcha\"; CFBundleURLSchemes = (gotcha); }))";
 				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Gotcha использует календарь для синхронизации ваших событий";
 				INFOPLIST_KEY_NSCalendarsUsageDescription = "Gotcha использует календарь для синхронизации ваших событий";
